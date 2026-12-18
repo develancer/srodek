@@ -1,0 +1,4 @@
+# Only needed to redraw figures, not to compile the text.
+numpy==1.26.4
+matplotlib==3.9.4
+pyproj==3.8.0

@@ -1,0 +1,18 @@
+Poland 2018 change on refinement at printed coordinates 0.00000000 m
+Antarctica all change on refinement at printed coordinates 0.00000000 m
+Russia 2026 change on refinement at printed coordinates 0.00000000 m
+Poland 2018
+  area 322720.42609940 km², edge and meridian orders 4, 7
+  mean log vector at mass projection (m) E 0.049079433 N -0.354633786
+  mean log vector at Fréchet point (m) E -0.000002260 N 0.000003607, norm 0.000004256
+  MSE (m²) 54512203385.869827 -> 54512203385.741615, reduction 0.128212
+Russia 2026
+  area 16907658.45830423 km², edge and meridian orders 3, 10
+  mean log vector at mass projection (m) E -3809.979004681 N 3831.726950700
+  mean log vector at Fréchet point (m) E -0.000000330 N 0.000004435, norm 0.000004447
+  MSE (m²) 4683561450493.553711 -> 4683531612296.286133, reduction 29838197.267578
+Antarctica all
+  area 13941988.48035549 km², edge and meridian orders 2, 8
+  mean log vector at mass projection (m) E -89.205208536 N -989.311285296
+  mean log vector at Fréchet point (m) E -0.000000301 N 0.000000370, norm 0.000000477
+  MSE (m²) 2421306993024.788574 -> 2421305997524.134277, reduction 995500.654297

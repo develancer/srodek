@@ -1,0 +1,5 @@
+# Reference environment for the numerical supplement, tested on Python 3.12.
+-r requirements-figures.txt
+pyogrio==0.13.0
+pyshp==3.2.0
+shapely==2.1.2

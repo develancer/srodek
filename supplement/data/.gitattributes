@@ -1,0 +1,4 @@
+# Preserve the exact bytes covered by the source checksums on every platform.
+poland/** binary
+*.sha256 text eol=lf
+*.csv text eol=lf

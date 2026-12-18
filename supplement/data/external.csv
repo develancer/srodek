@@ -1,0 +1,4 @@
+dataset,path,bytes,sha256,url
+SCAR ADD 7.13,review/antarctica/source/scar.zip,72957803,1e9103e9afaa012b0746eec487c0a473c70834bfc85220f89082e747658aaa66,https://ramadda.data.bas.ac.uk/repository/entry/get/add_coastline_high_res_polygon_v7_13.shp.zip?entryid=synth%3A1c81cf24-576f-43df-be72-a5c7dbb51ffb%3AL2FkZF9jb2FzdGxpbmVfaGlnaF9yZXNfcG9seWdvbl92N18xMy5zaHAuemlw
+World Bank ADM0 2026,review/russia/source/WB_GAD_ADM0.gpkg,60010496,6a19ba3263da10841433f43ead016cbe763395582f89af19b996f787bd4fa276,https://datacatalogfiles.worldbank.org/ddh-published/0038272/1/DR0095370/WB_Official_Boundaries_GeoPackage/WB_GAD_ADM0.gpkg
+World Bank ADM0 2020,review/russia/source/wbcountries.zip,6304345,019642b2a80f07fdae56baf15760971bf45119110bb0d9a90255df89be7e635c,https://datacatalogfiles.worldbank.org/ddh-published/0038272/DR0046659/wb_countries_admin0_10m.zip
